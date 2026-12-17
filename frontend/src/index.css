@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background: radial-gradient(circle at top, #1e2d3f 0%, #121820 45%, #0e141b 100%);
+  min-height: 100vh;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.disp {
+  font-family: Rajdhani, Inter, system-ui, sans-serif;
+}
+
+/* Barras de desplazamiento discretas estilo Steam */
+::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+::-webkit-scrollbar-track {
+  background: #0e141b;
+}
+::-webkit-scrollbar-thumb {
+  background: #2a475e;
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3d6585;
+}

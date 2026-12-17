@@ -1,0 +1,3 @@
+-r requirements.txt
+pyinstaller>=6.10,<7
+nodejs-wheel>=20,<25
